@@ -1,1 +1,0 @@
-<iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vT6eAynSEPFBLb9BQqYZ-MP7I9Wxi0O6eOhUoJ1SGXcUTE6Tr8bthJjILxb3-JPeq47elaZpkT6mjr8/pubchart?oid=1547324350&amp;format=image"></iframe>
